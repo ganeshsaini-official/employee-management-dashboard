@@ -39,6 +39,10 @@ The application contains 4 main screens:
 
 * Displays the captured image
 
+ ##  Demo Video
+Watch the project demo here:
+https://drive.google.com/file/d/1rnkUEqK8PxwL6adn5UwHodadAqEctzhU/view
+
 ## Technologies Used
 
 * React
